@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&pause=1500&color=58a6ff&center=true&vCenter=true&width=850&height=80&lines=%3E_Sayed+Ahmed+Husain;%3E_Full-Stack+Developer;%3E_Systems+Architect;%3E_Electrical+Engineer" alt="Identity Loop" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&pause=1500&color=58a6ff&center=true&vCenter=true&width=850&height=80&lines=%3E_Sayed+Ahmed+Husain;%3E_Full-Stack+Developer;;%3E_Software+Engineer%3E_Systems+Architect;;%3E_DevOps+Engineer%3E_Electrical+Engineer" alt="Identity Loop" />
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&pause=2500&color=3fb950&center=true&vCenter=true&width=850&height=50&lines=~/skills/go-rust-ts-js-c-cpp-python;~/web/react-nextjs-tailwind-vite-graphql;~/sys/linux-bash-docker-tcp-websockets;~/data/sqlite-postgres-mongo-mysql;~/core/concurrency-virtual-dom-algorithms;~/hw/arduino-solar-pv-power-electronics;~/eng/fire-safety-autocad-solidworks;~/biz/b2b-sales-tenders-project-management;~/mindset/zero-failure-systems-architecture;./execute_systems_bridge.sh" alt="Tech Stack and Expertise" />
 </div>
@@ -32,7 +32,7 @@ Most software developers joke about breaking production on Friday afternoon. Com
 ```bash
 $ whoami
 > Sayed Ahmed Husain
-> BSc Electrical Engineer | Full-Stack Developer & Systems Crafter (01 Edu)
+> BSc Electrical Engineer | HND Full-Stack Software Engineer - DevOps
 > CRPEP Licensed Engineer | Solar PV Specialist
 > Passion: Writing low-level systems, concurrent Go engines, and clean reactive UIs from scratch
 > Superpower: Can troubleshoot both your high-voltage distribution panel and your TCP socket leaks
